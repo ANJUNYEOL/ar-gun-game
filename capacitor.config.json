@@ -1,0 +1,7 @@
+{
+  "appId": "com.couple.argungame",
+  "appName": "AR 총게임",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "never" }
+}
